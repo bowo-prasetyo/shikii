@@ -139,8 +139,8 @@ A card is drafted in whichever language its author writes most naturally. It is 
 | Language | Register | Notes |
 |---|---|---|
 | `en` | Warm, plain, second person | British or American spelling is fine; be consistent within a card. |
-| `ja` | Polite です・ます, soft and unhurried | Address the visitor as あなた sparingly, or leave the subject implied. Avoid 〜べき, 〜なければならない, 〜してはいけない, and マナー used as a rulebook word. Prefer 〜てみる, 〜かもしれません, 〜と、…. Keep katakana loanwords to a minimum. |
-| `id` | Friendly, using *kamu* (as in *Tsumugi* and the other siblings) | Avoid *harus*, *jangan*, *wajib*, and *tidak sopan*. Prefer *coba*, *mungkin*, *kalau terasa pas*. Avoid regional slang unless the card is about that setting, and explain it if used. |
+| `ja` | Polite です・ます, soft and unhurried | Address the visitor as あなた sparingly, or leave the subject implied. Avoid 〜べき, 〜なければならない, 〜してはいけない, and マナー used as a rulebook word. Prefer 〜てみる, 〜かもしれません, 〜と、…. Keep katakana loanwords to a minimum. Vary how a *Notice* ends (〜に気づいてみましょう, 〜に目を向けてみましょう, 〜に耳を澄ませてみましょう, 〜を見てみましょう) so the deck does not read like a workbook. |
+| `id` | Friendly, using *kamu* (as in *Tsumugi* and the other siblings) | Avoid *harus*, *jangan*, *wajib*, and *tidak sopan*. Prefer *coba*, *mungkin*, *kalau terasa pas*. Avoid regional slang unless the card is about that setting, and explain it if used. Inside a quoted phrase the visitor might say to a host, an elder or someone they do not know well, use *saya*; keep *aku* for phrases between friends. |
 
 ### Cultural terms
 
