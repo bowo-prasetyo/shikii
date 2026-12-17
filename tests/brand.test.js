@@ -11,23 +11,46 @@ const day = { ink: PALETTE.sumi, accent: PALETTE.sabiAsagi }
 const night = { ink: PALETTE.kinari, accent: PALETTE.mizuAsagi }
 
 describe('the mark', () => {
-  it('is a lintel and two posts, a shoji panel, and one sill', () => {
+  it('is a lintel and two posts, a sliding panel, and one sill', () => {
     for (const g of [FULL, SMALL]) {
       const parts = shapes(g).map((s) => s.part)
       expect(parts.filter((p) => p === 'frame')).toHaveLength(3)
       expect(parts.filter((p) => p === 'sill')).toHaveLength(1)
-      expect(parts.filter((p) => p === 'panel').length).toBeGreaterThanOrEqual(1)
+      expect(parts.filter((p) => p === 'panel')).toHaveLength(4)
       expect(parts.at(-1)).toBe('sill')
+    }
+  })
+
+  it('is a doorframe, not a gate: the lintel never reaches past the posts', () => {
+    for (const g of [FULL, SMALL]) {
+      expect(g.lintel.x).toBe(g.posts.left)
+      expect(g.lintel.x + g.lintel.w).toBe(g.posts.right + g.posts.w)
+      expect(g.posts.y).toBeLessThan(g.lintel.y + g.lintel.h) // the posts tuck under the lintel
+    }
+  })
+
+  it('draws the panel standing on the sill, with its pull inside it', () => {
+    for (const g of [FULL, SMALL]) {
+      const { panel, hikite } = g
+      expect(panel.y + panel.h).toBe(g.sill.y)
+      expect(hikite.x).toBeGreaterThan(panel.x)
+      expect(hikite.x + hikite.w).toBeLessThan(panel.x + panel.w)
+      expect(hikite.y).toBeGreaterThan(panel.y)
+      expect(hikite.y + hikite.h).toBeLessThan(panel.y + panel.h)
+      // the pull sits at the panel's leading edge, the side the doorway opens on
+      expect(hikite.x - panel.x).toBeLessThan(panel.x + panel.w - hikite.x - hikite.w)
     }
   })
 
   it('stays inside the 64-unit grid, with the sill wider than the doorway', () => {
     for (const g of [FULL, SMALL]) {
-      for (const { rect, stroke = 0 } of shapes(g)) {
-        expect(rect.x - stroke / 2).toBeGreaterThanOrEqual(0)
-        expect(rect.y - stroke / 2).toBeGreaterThanOrEqual(0)
-        expect(rect.x + rect.width + stroke / 2).toBeLessThanOrEqual(64)
-        expect(rect.y + rect.height + stroke / 2).toBeLessThanOrEqual(64)
+      for (const { rect } of shapes(g)) {
+        expect(rect.width).toBeGreaterThan(0)
+        expect(rect.height).toBeGreaterThan(0)
+        expect(rect.x).toBeGreaterThanOrEqual(0)
+        expect(rect.y).toBeGreaterThanOrEqual(0)
+        expect(rect.x + rect.width).toBeLessThanOrEqual(64)
+        expect(rect.y + rect.height).toBeLessThanOrEqual(64)
       }
       expect(g.sill.x).toBeLessThan(g.posts.left)
       expect(g.sill.x + g.sill.w).toBeGreaterThan(g.posts.right + g.posts.w)
@@ -70,6 +93,8 @@ describe('the generated sources are up to date (npm run brand)', () => {
     ['docs/brand/mark.svg', markup(day)],
     ['docs/brand/mark-reversed.svg', markup(night)],
     ['docs/brand/social-preview.svg', markup(night)],
+    ['docs/brand/lockup.svg', markup(day)],
+    ['docs/brand/lockup-reversed.svg', markup(night)],
   ])('%s', (file, shapesMarkup) => {
     expect(read(file)).toContain(shapesMarkup)
   })

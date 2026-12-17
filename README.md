@@ -2,7 +2,7 @@
 
 *Pause at the threshold.*
 
-<img src="public/icon.svg" alt="The Shikii icon: a doorway with a half-open shoji panel above a long sill" width="72" height="72" />
+<img src="public/icon.svg" alt="The Shikii icon: a doorway with a sliding panel drawn half across, standing on a long sill" width="72" height="72" />
 
 Shikii is a quiet, private web app for the moments before stepping into someone else's space: arriving somewhere new, a conversation, being a guest or a host, a shared room, or putting a misstep right. Each day it offers a **Threshold card**: something to notice, why it matters, and one gentle move to try. Cards describe settings, never peoples, and invite rather than instruct.
 

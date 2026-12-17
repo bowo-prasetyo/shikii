@@ -36,7 +36,7 @@
   --mizu-asagi: #93c4c1; /* 水浅葱: night accent (8.9:1 on sumi) */
   --sabi-asagi-rgb: 47 95 98;
   --mizu-asagi-rgb: 147 196 193;
-  --tetsu: #1f3634; /* 鉄色 iron: the icon tile, the installed app's title bar, the social card */
+  --tetsu: #103a3c; /* 鉄色 iron: the icon tile, the installed app's title bar, the social card */
 
   /* Day (default) */
   --bg: var(--washi);
