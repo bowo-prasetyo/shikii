@@ -179,7 +179,7 @@ Each reviewer reads the card in their language(s) and answers:
 
 Review notes go in the **pull request**, not in the data files. The pull request description lists each new or changed card by `id` and, for each language, who read it and anything they raised. Reviewers may be credited by name or handle only with their permission; otherwise "a fluent `ja` reader" is enough.
 
-Cards still waiting for a reader stay in the pull request's description or a draft branch, never in `thresholds.json` on the default branch.
+Cards still waiting for a reader stay in `docs/drafts/` (a draft file such as `thresholds.draft.json` with its review sheet), in the pull request's description, or on a draft branch. They are never in `public/data/thresholds.json` on the default branch.
 
 ### Changes to existing cards
 
