@@ -1,0 +1,38 @@
+{
+  "name": "shikii",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A quiet companion for pausing at the threshold of unfamiliar spaces and stepping across with care, on your device only.",
+  "license": "MPL-2.0",
+  "homepage": "https://bowo-prasetyo.github.io/shikii/",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:drafts": "SHIKII_DRAFT_CARDS=1 vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "validate:data": "node scripts/validate-data.js",
+    "validate:upstream": "node scripts/validate-data.js --check-upstream",
+    "validate:release": "node scripts/validate-data.js --check-upstream --release",
+    "sync:support": "node scripts/sync-support.js",
+    "check": "npm run validate:data && npm test && npm run build",
+    "fonts": "python3 scripts/subset-fonts.py",
+    "brand": "node scripts/build-brand.js",
+    "icons": "node scripts/build-icons.js"
+  },
+  "dependencies": {
+    "idb": "^8.0.4",
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/test-utils": "^2.6.0",
+    "fake-indexeddb": "^6.2.9",
+    "jsdom": "^31.2.0",
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}

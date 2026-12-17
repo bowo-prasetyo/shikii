@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "thresholds": [
+    {
+      "id": "th-shoes-at-the-step",
+      "situation": "arrival",
+      "whereOften": {
+        "en": "In many homes in Japan and Indonesia, and some workplaces and places of worship",
+        "ja": "日本やインドネシアの多くの家庭、一部の職場や礼拝の場で",
+        "id": "Di banyak rumah di Jepang dan Indonesia, juga di sebagian tempat kerja dan tempat ibadah"
+      },
+      "notice": {
+        "en": "As you arrive, notice whether shoes are resting by the step or the door.",
+        "ja": "着いたとき、玄関や戸口のそばに靴が並んでいるかどうか、そっと目を向けてみましょう。",
+        "id": "Saat tiba, perhatikan apakah ada sepatu atau sandal yang ditaruh di dekat undakan atau pintu."
+      },
+      "whyItMatters": {
+        "en": "Keeping the outside world's dust at the doorway is a way of caring for the space where people sit, eat, and rest.",
+        "ja": "外のほこりを入口でとどめておくことは、人が座り、食べ、休む場所を大切にするひとつの形です。",
+        "id": "Menahan debu dari luar di ambang pintu adalah salah satu cara merawat ruang tempat orang duduk, makan, dan beristirahat."
+      },
+      "gentleMove": {
+        "en": "If you are unsure, pause and follow what others do, or simply ask. A sincere question is usually received warmly.",
+        "ja": "迷ったら、少し立ち止まってまわりの人に合わせるか、ひと言たずねてみてください。素直な問いかけは、たいてい温かく受け止められます。",
+        "id": "Kalau ragu, berhenti sejenak dan ikuti apa yang dilakukan orang lain, atau tanyakan saja. Pertanyaan yang tulus biasanya diterima dengan hangat."
+      }
+    },
+    {
+      "id": "th-greeting-who-welcomes",
+      "situation": "arrival",
+      "whereOften": {
+        "en": "In many family homes and community gatherings",
+        "ja": "多くの家庭や地域の集まりで",
+        "id": "Di banyak rumah keluarga dan pertemuan warga"
+      },
+      "notice": {
+        "en": "When you enter a gathering, notice who comes forward to welcome you, and who the room seems to turn toward.",
+        "ja": "集まりの場に入ったら、だれが迎えに出てくれたか、部屋の人たちがだれのほうを向いているかに気づいてみましょう。",
+        "id": "Saat masuk ke sebuah pertemuan, perhatikan siapa yang maju menyambutmu, dan ke arah siapa orang-orang di ruangan itu seolah menghadap."
+      },
+      "whyItMatters": {
+        "en": "Greeting the host or the eldest person first acknowledges the care it took to bring everyone together. It tells them their welcome reached you.",
+        "ja": "迎えてくれた人や年長の方に最初にあいさつすることは、人を集めてくれた心づかいに応えることです。歓迎がちゃんと届いた、という合図にもなります。",
+        "id": "Menyapa tuan rumah atau orang yang paling tua lebih dulu adalah cara menghargai usaha mereka mengumpulkan semua orang. Itu memberi tahu mereka bahwa sambutannya sampai kepadamu."
+      },
+      "gentleMove": {
+        "en": "Before settling in, offer a short greeting to whoever welcomed you. A smile and \"thank you for having me,\" in any language, is plenty.",
+        "ja": "腰を落ち着ける前に、迎えてくれた人へ短くあいさつを。笑顔と「お招きいただいてありがとうございます」のひと言で十分です。どの言語でもかまいません。",
+        "id": "Sebelum duduk, sapa dulu orang yang menyambutmu. Senyum dan ucapan \"terima kasih sudah mengundang\", dalam bahasa apa pun, sudah cukup."
+      }
+    },
+    {
+      "id": "th-waiting-to-be-seated",
+      "situation": "arrival",
+      "whereOften": {
+        "en": "In many homes, offices, and meals shared with elders",
+        "ja": "多くの家庭や職場、目上の人との食事の席で",
+        "id": "Di banyak rumah, kantor, dan acara makan bersama orang yang lebih tua"
+      },
+      "notice": {
+        "en": "Notice whether the seats seem to have a quiet order: near the door, by the window, at the head of the table.",
+        "ja": "席にさりげない順番がありそうか、気づいてみましょう。戸口の近く、窓ぎわ、テーブルの奥など。",
+        "id": "Perhatikan apakah tempat duduk punya urutan yang tak terucap: dekat pintu, dekat jendela, atau di ujung meja."
+      },
+      "whyItMatters": {
+        "en": "Many hosts like to offer their most comfortable place to a guest. Waiting a moment lets them give that small gift.",
+        "ja": "迎える側の多くは、いちばん居心地のよい席をお客さんにすすめたいと思っています。少し待つことで、その小さな贈りものを受け取ることができます。",
+        "id": "Banyak tuan rumah senang menawarkan tempat paling nyaman kepada tamu. Menunggu sebentar memberi mereka kesempatan memberikan hadiah kecil itu."
+      },
+      "gentleMove": {
+        "en": "If you are not sure where to sit, linger for a breath and let the host guide you. If no one does, any seat chosen with a smile is fine.",
+        "ja": "どこに座ればいいか迷ったら、ひと呼吸おいて、案内してもらうのを待ってみてください。だれも案内しなければ、笑顔で選んだ席ならどこでも大丈夫です。",
+        "id": "Kalau tidak yakin mau duduk di mana, tunggu sejenak dan biarkan tuan rumah mengarahkanmu. Kalau tidak ada yang mengarahkan, kursi mana pun yang kamu pilih sambil tersenyum tidak apa-apa."
+      }
+    },
+    {
+      "id": "th-room-volume",
+      "situation": "arrival",
+      "whereOften": null,
+      "notice": {
+        "en": "As you step in, listen to the room's volume. Are people speaking softly, or is there easy laughter?",
+        "ja": "中に入ったら、部屋の声の大きさに耳を澄ませてみましょう。静かに話しているでしょうか、それとも気軽な笑い声が聞こえるでしょうか。",
+        "id": "Saat melangkah masuk, dengarkan suasana ruangan. Apakah orang-orang berbicara pelan, atau ada tawa yang santai?"
+      },
+      "whyItMatters": {
+        "en": "Matching the room's sound for the first few minutes is a way of joining what is already happening, rather than asking it to change for you.",
+        "ja": "最初の数分、その場の音に合わせることは、場を自分に合わせてもらうのではなく、すでにある流れに加わるということです。",
+        "id": "Menyesuaikan diri dengan suara ruangan di beberapa menit pertama adalah cara ikut bergabung dengan apa yang sudah berlangsung, bukan meminta suasana berubah untukmu."
+      },
+      "gentleMove": {
+        "en": "Let your first words come at the room's own volume. Once you have settled in, you can be more fully yourself.",
+        "ja": "最初のひと言は、その部屋の声の大きさで。なじんできたら、もっと自分らしくしていて大丈夫です。",
+        "id": "Biarkan kata-kata pertamamu keluar dengan volume ruangan itu. Setelah merasa nyaman, kamu bisa lebih menjadi dirimu sendiri."
+      }
+    },
+    {
+      "id": "th-what-the-time-means",
+      "situation": "arrival",
+      "whereOften": null,
+      "notice": {
+        "en": "Notice what \"seven o'clock\" seems to mean to the people who invited you: exactly seven, a little before, or sometime in the evening.",
+        "ja": "招いてくれた人にとって「七時」がどんな意味なのか、気づいてみましょう。ちょうど七時か、少し前か、それとも夜のどこかでいいのか。",
+        "id": "Perhatikan apa arti \"jam tujuh\" bagi orang yang mengundangmu: tepat jam tujuh, sedikit lebih awal, atau kapan saja di malam itu."
+      },
+      "whyItMatters": {
+        "en": "Time carries care in different ways. Arriving early can show eagerness; arriving a little later can leave a host room to finish preparing. Both can be kind.",
+        "ja": "時間にこめる心づかいは、人によってさまざまです。早めに着けば楽しみにしている気持ちが伝わり、少し遅めに着けば準備を終える余裕を相手に残せます。どちらもやさしさになりえます。",
+        "id": "Waktu bisa membawa perhatian dengan cara yang berbeda. Datang lebih awal bisa menunjukkan antusiasme; datang sedikit lebih lambat bisa memberi tuan rumah ruang untuk menyelesaikan persiapan. Keduanya bisa sama-sama baik."
+      },
+      "gentleMove": {
+        "en": "If you are unsure, ask lightly when you are invited: \"Is it all right if I come around seven?\" Their answer will tell you a lot.",
+        "ja": "迷ったら、招かれたときに軽くたずねてみてください。「七時ごろにうかがっても大丈夫ですか」。その答えから、たくさんのことがわかります。",
+        "id": "Kalau ragu, tanyakan dengan ringan saat diundang: \"Boleh aku datang sekitar jam tujuh?\" Jawabannya akan memberitahumu banyak hal."
+      }
+    },
+    {
+      "id": "th-unspoken-pause",
+      "situation": "conversation",
+      "whereOften": null,
+      "notice": {
+        "en": "Notice the brief silence after someone finishes speaking, before you answer.",
+        "ja": "相手が話し終えてから、こちらが答えるまでの短い沈黙に気づいてみましょう。",
+        "id": "Perhatikan jeda singkat setelah seseorang selesai bicara, sebelum kamu menjawab."
+      },
+      "whyItMatters": {
+        "en": "In many settings, a pause is not awkwardness. It is room for the other person's words to settle.",
+        "ja": "多くの場で、間は気まずさではありません。相手の言葉が落ち着くための余白です。",
+        "id": "Di banyak suasana, jeda bukanlah kecanggungan. Itu ruang agar kata-kata orang lain sempat mengendap."
+      },
+      "gentleMove": {
+        "en": "Take one quiet breath before replying, or meet a disagreement with a question first.",
+        "ja": "答える前に、静かにひと呼吸。意見がちがうときは、まず問いかけから始めてみてください。",
+        "id": "Tarik satu napas tenang sebelum menjawab, atau sambut perbedaan pendapat dengan sebuah pertanyaan lebih dulu."
+      }
+    },
+    {
+      "id": "th-soft-no",
+      "situation": "conversation",
+      "whereOften": {
+        "en": "In many workplaces and families where harmony is guarded carefully",
+        "ja": "和をとても大切にする多くの職場や家庭で",
+        "id": "Di banyak tempat kerja dan keluarga yang sangat menjaga kerukunan"
+      },
+      "notice": {
+        "en": "When someone answers a request with \"I'll try\" or \"maybe later,\" listen to the tone as well as the words.",
+        "ja": "頼みごとに「やってみます」「また今度」と返ってきたときは、言葉だけでなく声の調子にも耳を傾けてみましょう。",
+        "id": "Saat seseorang menjawab permintaan dengan \"nanti aku usahakan\" atau \"mungkin lain kali\", dengarkan nadanya, bukan hanya kata-katanya."
+      },
+      "whyItMatters": {
+        "en": "A gentle answer can be a way of protecting the relationship, sparing you both the sting of a flat refusal. Hearing it kindly keeps that care intact.",
+        "ja": "やわらかい返事は、関係を守るための心づかいであることがあります。はっきり断るときの痛みを、おたがいに負わせないためです。そう受け取れば、その心づかいはそのまま残ります。",
+        "id": "Jawaban yang lembut bisa menjadi cara menjaga hubungan, agar kalian berdua tidak merasakan perihnya penolakan yang terang-terangan. Mendengarnya dengan baik menjaga kepedulian itu tetap utuh."
+      },
+      "gentleMove": {
+        "en": "Leave an easy way out: \"No worries if it's difficult.\" It lets them answer honestly without awkwardness, and you will both feel lighter.",
+        "ja": "相手に逃げ道を残しておきましょう。「難しければ、気にしないでくださいね」。そうすれば相手も正直に答えやすく、おたがいの気持ちも軽くなります。",
+        "id": "Beri jalan keluar yang mudah: \"Tidak apa-apa kalau merepotkan, ya.\" Itu membuat mereka bisa menjawab jujur tanpa canggung, dan kalian berdua akan merasa lebih ringan."
+      }
+    },
+    {
+      "id": "th-heard-before-helped",
+      "situation": "conversation",
+      "whereOften": null,
+      "notice": {
+        "en": "When someone shares a worry, notice whether they seem to want an answer or simply to be heard.",
+        "ja": "だれかが心配ごとを話してくれたとき、答えがほしいのか、ただ聞いてほしいのか、気づいてみましょう。",
+        "id": "Saat seseorang berbagi kekhawatiran, perhatikan apakah mereka ingin jawaban atau hanya ingin didengar."
+      },
+      "whyItMatters": {
+        "en": "Advice offered too soon can feel as if the story was taken away. Being listened to all the way through is often the help someone was hoping for.",
+        "ja": "早すぎる助言は、話そのものを取り上げられたように感じさせることがあります。最後まで聞いてもらえることが、その人の望んでいた助けであることも多いのです。",
+        "id": "Saran yang diberikan terlalu cepat bisa terasa seperti ceritanya diambil alih. Didengarkan sampai selesai sering kali justru bantuan yang mereka harapkan."
+      },
+      "gentleMove": {
+        "en": "Before offering a suggestion, ask gently: \"Would it help to talk it through, or would you like some ideas?\"",
+        "ja": "提案する前に、そっとたずねてみてください。「このまま話を聞きましょうか。それとも、何か案があったほうがいいですか」",
+        "id": "Sebelum memberi saran, tanyakan dengan lembut: \"Mau aku dengarkan dulu, atau mau minta ide?\""
+      }
+    },
+    {
+      "id": "th-what-to-call-someone",
+      "situation": "conversation",
+      "whereOften": null,
+      "notice": {
+        "en": "Notice how people around you address one another: by given name, family name, a title, or a word like \"teacher\" or \"older sister.\"",
+        "ja": "まわりの人がおたがいをどう呼んでいるか、気づいてみましょう。名前か、名字か、肩書きか、それとも「先生」や「お姉さん」のような呼び方か。",
+        "id": "Perhatikan bagaimana orang-orang di sekitarmu saling memanggil: dengan nama depan, nama keluarga, gelar, atau sebutan seperti \"Kak\", \"Mas\", atau \"Bu Guru\"."
+      },
+      "whyItMatters": {
+        "en": "The way we call someone carries closeness and respect at once. Following the room's lead shows you have been paying attention to the relationships in it.",
+        "ja": "人の呼び方には、親しさと敬意が一緒にこめられています。その場の呼び方にならうことは、そこにある関係に心を配っているしるしになります。",
+        "id": "Cara kita memanggil seseorang membawa kedekatan sekaligus rasa hormat. Mengikuti kebiasaan di ruangan itu menunjukkan kamu memperhatikan hubungan-hubungan yang ada di sana."
+      },
+      "gentleMove": {
+        "en": "Until you know, use the form others use, or simply ask: \"What would you like me to call you?\" Most people are glad to be asked.",
+        "ja": "わかるまでは、まわりと同じ呼び方を使うか、率直にたずねてみてください。「何とお呼びすればいいですか」。たいていの人は、たずねられるとうれしいものです。",
+        "id": "Selama belum tahu, pakai sapaan yang dipakai orang lain, atau tanyakan saja: \"Enaknya aku panggil apa?\" Kebanyakan orang senang ditanya."
+      }
+    },
+    {
+      "id": "th-small-sounds-of-listening",
+      "situation": "conversation",
+      "whereOften": null,
+      "notice": {
+        "en": "Notice the small sounds and nods people make while someone else is speaking: \"mm,\" \"I see,\" a quiet \"yes.\"",
+        "ja": "だれかが話しているあいだ、聞き手が返す小さな声やうなずきに気づいてみましょう。「うん」「なるほど」「ええ」。",
+        "id": "Perhatikan suara-suara kecil dan anggukan yang dibuat orang saat orang lain sedang bicara: \"hmm\", \"oh begitu\", atau \"iya\" yang pelan."
+      },
+      "whyItMatters": {
+        "en": "These small signals tell the speaker, \"I'm with you; please go on.\" A nod can mean \"I'm listening\" as much as \"I agree.\" It is a way of keeping someone company.",
+        "ja": "こうした小さな合図は「ちゃんと聞いています、続けてください」という意味です。いつも賛成を表すわけではありません。寄りそっているというしるしです。",
+        "id": "Tanda-tanda kecil ini memberi tahu pembicara, \"Aku mengikuti, silakan lanjut.\" Tidak selalu berarti setuju. Itu tanda menemani."
+      },
+      "gentleMove": {
+        "en": "Offer a few of your own as you listen: a nod, a soft \"mm.\" If you are unsure whether a \"yes\" meant agreement, you can gently check later.",
+        "ja": "聞きながら、こちらからもいくつか返してみてください。うなずきや、やわらかい「うん」。その「はい」が賛成だったのか気になったら、あとでそっと確かめても大丈夫です。",
+        "id": "Berikan juga tanda darimu saat mendengarkan: anggukan, atau \"hmm\" yang lembut. Kalau ragu apakah \"iya\" tadi berarti setuju, kamu bisa memastikannya pelan-pelan nanti."
+      }
+    },
+    {
+      "id": "th-receiving-with-both-hands",
+      "situation": "hospitality",
+      "whereOften": {
+        "en": "In many shops, offices, and homes in Japan and Indonesia",
+        "ja": "日本やインドネシアの多くの店、職場、家庭で",
+        "id": "Di banyak toko, kantor, dan rumah di Jepang dan Indonesia"
+      },
+      "notice": {
+        "en": "Notice how something is handed to you: a cup, a card, change at a counter. Is it offered with both hands, or with a small pause?",
+        "ja": "物がどう手渡されるかに気づいてみましょう。湯のみ、名刺、レジのおつり。両手で差し出されているでしょうか、それとも小さな間があるでしょうか。",
+        "id": "Perhatikan bagaimana sesuatu diberikan kepadamu: secangkir teh, kartu nama, atau uang kembalian di kasir. Apakah diberikan dengan dua tangan, atau dengan jeda kecil?"
+      },
+      "whyItMatters": {
+        "en": "Giving or receiving with both hands slows the moment down. It says: what passes between us has my full attention.",
+        "ja": "両手で渡したり受け取ったりすると、その瞬間がゆっくりになります。いま交わしているものに心を向けています、と伝わるのです。",
+        "id": "Memberi atau menerima dengan dua tangan membuat momen itu melambat. Seolah berkata: apa yang berpindah di antara kita mendapat perhatian penuhku."
+      },
+      "gentleMove": {
+        "en": "Receive with both hands when you can, or touch your free hand lightly to your other arm. Even half a second of slowness is felt.",
+        "ja": "できるときは両手で受け取ってみてください。片手がふさがっていたら、空いた手を反対の腕にそっと添えるだけでも。ほんの半秒のゆとりが伝わります。",
+        "id": "Terimalah dengan dua tangan kalau bisa, atau sentuhkan tangan yang lain dengan ringan ke lenganmu. Melambat setengah detik pun terasa."
+      }
+    },
+    {
+      "id": "th-a-second-offer",
+      "situation": "hospitality",
+      "whereOften": {
+        "en": "In many homes where guests are fed generously",
+        "ja": "お客さんを手厚くもてなす多くの家庭で",
+        "id": "Di banyak rumah yang menjamu tamunya dengan murah hati"
+      },
+      "notice": {
+        "en": "When food or drink is offered, notice whether the host offers again after a first \"no, thank you.\"",
+        "ja": "食べものや飲みものをすすめられたとき、最初に「いえ、けっこうです」と言ったあとで、もう一度すすめられるかどうかに気づいてみましょう。",
+        "id": "Saat ditawari makanan atau minuman, perhatikan apakah tuan rumah menawarkan lagi setelah \"tidak usah, terima kasih\" yang pertama."
+      },
+      "whyItMatters": {
+        "en": "Offering more is how many hosts say \"you are welcome here.\" A gentle first refusal and a second offer can be a small, friendly dance, not a test.",
+        "ja": "もっとどうぞとすすめることは、多くの迎え手にとって「ようこそ」の言い方です。最初の遠慮と二度目のおすすめは、小さく親しみのあるやりとり。試されているわけではありません。",
+        "id": "Menawarkan lagi adalah cara banyak tuan rumah berkata \"kamu diterima di sini.\" Penolakan halus yang pertama dan tawaran kedua bisa menjadi tarian kecil yang ramah, bukan ujian."
+      },
+      "gentleMove": {
+        "en": "If you would like some, accept with thanks. If you would rather not, a warm \"It was delicious, and I'm happily full\" lets them know their care landed.",
+        "ja": "いただきたければ、お礼を言って受け取ってください。遠慮したいときは、「とてもおいしかったです。もうおなかいっぱいです」と温かく伝えれば、心づかいが届いたことが伝わります。",
+        "id": "Kalau kamu mau, terima dengan ucapan terima kasih. Kalau tidak, ucapan hangat seperti \"Enak sekali, aku sudah kenyang\" memberi tahu mereka bahwa perhatiannya sampai."
+      }
+    },
+    {
+      "id": "th-offering-a-hand",
+      "situation": "hospitality",
+      "whereOften": null,
+      "notice": {
+        "en": "Near the end of a meal or gathering, notice who is quietly clearing, washing, or packing up.",
+        "ja": "食事や集まりの終わりごろ、だれが静かに片づけたり、洗いものをしたり、荷物をまとめたりしているか、気づいてみましょう。",
+        "id": "Menjelang akhir makan atau pertemuan, perhatikan siapa yang diam-diam membereskan, mencuci piring, atau mengemas barang."
+      },
+      "whyItMatters": {
+        "en": "Offering a hand says you see the work behind the welcome. Even if your offer is declined, it is remembered.",
+        "ja": "手伝いを申し出ることは、もてなしの裏にある手間が見えている、と伝えることです。たとえ断られても、その気持ちは覚えていてもらえます。",
+        "id": "Menawarkan bantuan berarti kamu melihat kerja di balik sambutan itu. Meski tawaranmu ditolak, niat itu tetap diingat."
+      },
+      "gentleMove": {
+        "en": "Ask once, simply: \"Can I help with anything?\" If they say no, thank them and let it rest. Sometimes hosting is the gift they want to give.",
+        "ja": "一度だけ、シンプルにたずねてみてください。「何か手伝えることはありますか」。断られたら、お礼を言ってそのままに。もてなすこと自体が、その人の贈りものであることもあります。",
+        "id": "Tanyakan sekali saja, dengan sederhana: \"Ada yang bisa aku bantu?\" Kalau mereka bilang tidak, ucapkan terima kasih dan biarkan saja. Kadang menjamu adalah hadiah yang ingin mereka berikan."
+      }
+    },
+    {
+      "id": "th-a-small-thing-to-share",
+      "situation": "hospitality",
+      "whereOften": {
+        "en": "In many homes in Japan, Indonesia, and beyond",
+        "ja": "日本やインドネシアをはじめ、多くの土地の家庭で",
+        "id": "Di banyak rumah di Jepang, Indonesia, dan tempat-tempat lain"
+      },
+      "notice": {
+        "en": "Before visiting someone's home, notice whether you would feel more at ease bringing a small something.",
+        "ja": "だれかの家を訪ねる前に、ちょっとしたものを持っていくと気持ちが楽になりそうか、気づいてみましょう。",
+        "id": "Sebelum berkunjung ke rumah seseorang, perhatikan apakah kamu akan merasa lebih tenang kalau membawa sesuatu yang kecil."
+      },
+      "whyItMatters": {
+        "en": "A small thing to share is less about the object than about arriving with your hands already open. It says, \"I thought of you before I came.\"",
+        "ja": "分けあえる小さなものは、品物そのものより、手を開いて訪ねる気持ちを表します。「来る前に、あなたのことを思っていました」と伝わるのです。",
+        "id": "Sesuatu yang kecil untuk dinikmati bersama bukan soal barangnya, melainkan datang dengan tangan yang sudah terbuka. Seolah berkata, \"Aku memikirkanmu sebelum datang.\""
+      },
+      "gentleMove": {
+        "en": "If you would like to bring something, a small, easy thing to share is plenty. A warm \"thank you for having me\" at the door matters more than what is in your hands.",
+        "ja": "何か持っていきたければ、気軽に分けあえる小さなもので十分です。玄関での「お招きありがとうございます」という温かいひと言は、手に持っているものよりずっと大切です。",
+        "id": "Kalau ingin membawa sesuatu, hal kecil yang mudah dibagi sudah cukup. Ucapan hangat \"terima kasih sudah mengundang\" di pintu lebih berarti daripada apa yang ada di tanganmu."
+      }
+    },
+    {
+      "id": "th-thanks-for-the-other-day",
+      "situation": "hospitality",
+      "whereOften": {
+        "en": "In many workplaces and neighborhoods",
+        "ja": "多くの職場やご近所づきあいで",
+        "id": "Di banyak tempat kerja dan lingkungan tetangga"
+      },
+      "notice": {
+        "en": "Notice whether people mention a kindness again the next time they meet: \"Thank you for the other day.\"",
+        "ja": "次に会ったとき、以前の親切にもう一度ふれる人がいるかどうかに気づいてみましょう。「先日はありがとうございました」。",
+        "id": "Perhatikan apakah orang menyebut sebuah kebaikan lagi saat bertemu berikutnya: \"Terima kasih untuk yang kemarin.\""
+      },
+      "whyItMatters": {
+        "en": "Thanking someone a second time, days later, shows that their kindness stayed with you. It turns one moment into a thread between you.",
+        "ja": "何日かたってからもう一度お礼を言うと、その親切が心に残っていたことが伝わります。ひとつの出来事が、ふたりのあいだをつなぐ糸になります。",
+        "id": "Berterima kasih untuk kedua kalinya, beberapa hari kemudian, menunjukkan bahwa kebaikan itu membekas padamu. Satu momen pun menjadi benang di antara kalian."
+      },
+      "gentleMove": {
+        "en": "Next time you see someone who helped or hosted you, mention it lightly: \"Thank you again for the other day.\" A short message works too.",
+        "ja": "助けてくれた人やもてなしてくれた人に次に会ったら、軽くふれてみてください。「先日はありがとうございました」。短いメッセージでもかまいません。",
+        "id": "Saat bertemu lagi dengan orang yang pernah membantu atau menjamumu, sebut dengan ringan: \"Terima kasih lagi untuk yang kemarin.\" Pesan singkat juga bisa."
+      }
+    },
+    {
+      "id": "th-quiet-carriage",
+      "situation": "shared-space",
+      "whereOften": {
+        "en": "In many quiet train carriages and buses, especially in busy cities",
+        "ja": "多くの静かな電車やバスの中、とくに人の多い街で",
+        "id": "Di banyak gerbong kereta dan bus yang tenang, terutama di kota yang ramai"
+      },
+      "notice": {
+        "en": "On a train or bus, notice how loudly the people around you are speaking, and whether phones are ringing or silent.",
+        "ja": "電車やバスの中で、まわりの人がどれくらいの声で話しているか、電話が鳴っているか静かかに気づいてみましょう。",
+        "id": "Di kereta atau bus, perhatikan seberapa keras orang di sekitarmu berbicara, dan apakah ponsel berdering atau senyap."
+      },
+      "whyItMatters": {
+        "en": "Shared quiet is something everyone gives a little of. In that stillness, people rest after work, read, or simply gather themselves.",
+        "ja": "共有の静けさは、みんなが少しずつ差し出しているものです。その静けさの中で、仕事帰りに休んだり、本を読んだり、ただ気持ちを整えたりしている人がいます。",
+        "id": "Ketenangan bersama adalah sesuatu yang diberikan sedikit demi sedikit oleh semua orang. Dalam keheningan itu, ada yang beristirahat sepulang kerja, membaca, atau sekadar menenangkan diri."
+      },
+      "gentleMove": {
+        "en": "Lower your voice to match those around you, and let calls wait until you step off. If you forget, a small nod of apology is enough.",
+        "ja": "まわりに合わせて声を落とし、電話は降りるまで待ってみてください。うっかりしても、小さく会釈すれば十分です。",
+        "id": "Pelankan suaramu menyesuaikan orang di sekitar, dan tunda panggilan sampai kamu turun. Kalau lupa, anggukan kecil tanda maaf sudah cukup."
+      }
+    },
+    {
+      "id": "th-sorting-what-we-throw-away",
+      "situation": "shared-space",
+      "whereOften": {
+        "en": "In many neighborhoods and apartment buildings with local sorting rules",
+        "ja": "地域ごとの分別のきまりがある多くの町や集合住宅で",
+        "id": "Di banyak lingkungan dan gedung apartemen yang punya aturan pilah sampah setempat"
+      },
+      "notice": {
+        "en": "Near the bins at home, at work, or in the neighborhood, notice the labels, colors, or small signs about what goes where.",
+        "ja": "家や職場、近所のごみ置き場で、何をどこに出すかを示すラベルや色、小さな貼り紙に気づいてみましょう。",
+        "id": "Di dekat tempat sampah di rumah, kantor, atau lingkungan, perhatikan label, warna, atau tanda kecil tentang apa dibuang ke mana."
+      },
+      "whyItMatters": {
+        "en": "Sorting carefully is a quiet way of looking after the people who collect, carry, and process what we throw away, and the neighbors who share the street.",
+        "ja": "ていねいに分けることは、ごみを集め、運び、処理してくれる人たちや、同じ通りに暮らすご近所を思いやる静かな方法です。",
+        "id": "Memilah dengan cermat adalah cara diam-diam merawat orang-orang yang mengumpulkan, mengangkut, dan mengolah apa yang kita buang, juga tetangga yang berbagi jalan yang sama."
+      },
+      "gentleMove": {
+        "en": "Take a moment to read the signs, or ask a neighbor once. Getting it wrong now and then is part of learning; no one expects perfection in the first week.",
+        "ja": "少し時間をとって表示を読むか、一度近所の人にたずねてみてください。ときどき間違えるのも、慣れていく途中のこと。最初の一週間から完璧な人はいません。",
+        "id": "Luangkan waktu sejenak untuk membaca tandanya, atau tanyakan sekali kepada tetangga. Sesekali keliru adalah bagian dari belajar; tidak ada yang mengharapkan sempurna di minggu pertama."
+      }
+    },
+    {
+      "id": "th-half-a-step-aside",
+      "situation": "shared-space",
+      "whereOften": null,
+      "notice": {
+        "en": "At a doorway, a lift, or a train door, notice which way people are moving and where they stand while they wait.",
+        "ja": "戸口やエレベーター、電車のドアの前で、人がどちらへ動いていて、待つあいだどこに立っているかに気づいてみましょう。",
+        "id": "Di depan pintu, lift, atau pintu kereta, perhatikan ke arah mana orang bergerak dan di mana mereka berdiri saat menunggu."
+      },
+      "whyItMatters": {
+        "en": "Letting people out before stepping in, or standing to one side, keeps a busy space flowing gently for everyone, including someone carrying a child or a heavy bag.",
+        "ja": "降りる人を先に通したり、脇に寄って待ったりすると、混みあう場所がだれにとってもなめらかに流れます。子どもを抱いた人や、重い荷物を持った人にとっても。",
+        "id": "Membiarkan orang keluar dulu sebelum masuk, atau berdiri di sisi, membuat tempat yang ramai tetap mengalir dengan lembut bagi semua orang, termasuk yang menggendong anak atau membawa tas berat."
+      },
+      "gentleMove": {
+        "en": "Pause half a step to the side and let the flow pass before joining it. If you are unsure where the line ends, it is fine to ask, \"Is this the end of the line?\"",
+        "ja": "半歩脇に寄って、流れが過ぎるのを待ってから加わってみてください。列の最後がわからなければ、「ここが最後尾ですか」とたずねて大丈夫です。",
+        "id": "Bergeserlah setengah langkah ke samping dan biarkan arus lewat sebelum ikut bergabung. Kalau tidak yakin di mana ujung antrean, tidak apa-apa bertanya, \"Ini antrean paling belakang, ya?\""
+      }
+    },
+    {
+      "id": "th-greeting-in-passing",
+      "situation": "shared-space",
+      "whereOften": null,
+      "notice": {
+        "en": "Notice whether neighbors exchange a small greeting in passing: a nod in the stairwell, a \"good morning\" at the gate.",
+        "ja": "近所の人どうしが、すれちがうときに小さなあいさつを交わしているかどうか、気づいてみましょう。階段での会釈や、門の前での「おはようございます」。",
+        "id": "Perhatikan apakah tetangga saling bertukar salam kecil saat berpapasan: anggukan di tangga, atau \"selamat pagi\" di depan pagar."
+      },
+      "whyItMatters": {
+        "en": "A brief greeting, repeated over weeks, slowly turns strangers into neighbors. It also quietly says, \"I am here, and I see you.\"",
+        "ja": "短いあいさつを何週間も重ねるうちに、知らない人がだんだんご近所さんになっていきます。「ここにいます。あなたのことも見ています」と静かに伝えることでもあります。",
+        "id": "Salam singkat yang diulang selama berminggu-minggu perlahan mengubah orang asing menjadi tetangga. Itu juga diam-diam berkata, \"Aku ada di sini, dan aku melihatmu.\""
+      },
+      "gentleMove": {
+        "en": "Offer a small greeting or nod when you pass. It needs no conversation; showing up kindly, day after day, is enough.",
+        "ja": "すれちがうときに、小さくあいさつか会釈をしてみてください。会話にしなくても大丈夫。毎日やさしく顔を合わせるだけで十分です。",
+        "id": "Berikan salam kecil atau anggukan saat berpapasan. Tidak perlu menjadi obrolan; hadir dengan ramah, hari demi hari, sudah cukup."
+      }
+    },
+    {
+      "id": "th-offering-a-seat",
+      "situation": "shared-space",
+      "whereOften": null,
+      "notice": {
+        "en": "In a waiting room or a busy carriage, notice who might need a seat more than you: someone older, pregnant, unwell, or carrying a lot.",
+        "ja": "待合室や混んだ車内で、自分より席を必要としていそうな人に気づいてみましょう。年配の人、妊娠している人、具合の悪そうな人、荷物の多い人。",
+        "id": "Di ruang tunggu atau di gerbong yang penuh, perhatikan siapa yang mungkin lebih membutuhkan tempat duduk daripada kamu: orang yang lebih tua, sedang hamil, sedang tidak sehat, atau membawa banyak barang."
+      },
+      "whyItMatters": {
+        "en": "Offering a seat is one of the simplest ways to make a public space feel like a shared home. It asks nothing but a moment of attention.",
+        "ja": "席をゆずることは、公共の場をみんなの家のように感じさせる、いちばん簡単な方法のひとつです。必要なのは、ほんの少し心を向けることだけです。",
+        "id": "Menawarkan tempat duduk adalah salah satu cara paling sederhana membuat ruang publik terasa seperti rumah bersama. Yang dibutuhkan hanya sejenak perhatian."
+      },
+      "gentleMove": {
+        "en": "Catch their eye and gesture to the seat, or simply stand. If they decline, smile and let it be. The offer itself was kind.",
+        "ja": "目が合ったら席を手で示すか、そっと立ってみてください。断られたら、笑顔でそのままに。申し出たこと自体が、やさしさです。",
+        "id": "Tatap matanya dan tunjuk kursinya, atau berdiri saja. Kalau mereka menolak, tersenyumlah dan biarkan saja. Tawaranmu itu sendiri sudah sebuah kebaikan."
+      }
+    },
+    {
+      "id": "th-spoke-over-someone",
+      "situation": "repair",
+      "whereOften": null,
+      "notice": {
+        "en": "Notice if you started speaking while someone else was still finishing their thought.",
+        "ja": "相手がまだ話し終えていないうちに、自分が話しはじめていたら、それに気づいてみましょう。",
+        "id": "Perhatikan kalau kamu mulai bicara saat orang lain masih menyelesaikan pikirannya."
+      },
+      "whyItMatters": {
+        "en": "Everyone does this, especially when excited or nervous. Noticing it is already a kind of respect: it means you are listening for the other person.",
+        "ja": "だれにでもあることです。わくわくしているときや緊張しているときは、なおさら。気づけたこと自体が、もう敬意のひとつ。相手の声に耳を向けているということだからです。",
+        "id": "Semua orang pernah begini, apalagi saat sedang bersemangat atau gugup. Menyadarinya saja sudah merupakan bentuk hormat: artinya kamu memperhatikan orang lain."
+      },
+      "gentleMove": {
+        "en": "Pause and hand the moment back: \"Sorry, please go on.\" Then let them finish fully before you add anything.",
+        "ja": "いったん止まって、話を返してみてください。「すみません、どうぞ続けてください」。そして相手が最後まで話し終えてから、言葉を足しましょう。",
+        "id": "Berhenti sejenak dan kembalikan kesempatannya: \"Maaf, silakan lanjutkan.\" Lalu biarkan mereka selesai sepenuhnya sebelum kamu menambahkan sesuatu."
+      }
+    },
+    {
+      "id": "th-one-plain-apology",
+      "situation": "repair",
+      "whereOften": null,
+      "notice": {
+        "en": "After a small misstep, such as a wrong word or a missed cue, notice the urge to explain at length, or to hide.",
+        "ja": "言葉の選び間違いや合図の見落としなど、ちょっとしたつまずきのあとで、長々と説明したくなったり、隠れたくなったりする気持ちに気づいてみましょう。",
+        "id": "Setelah salah langkah kecil, seperti kata yang keliru atau isyarat yang terlewat, perhatikan dorongan untuk menjelaskan panjang lebar, atau ingin bersembunyi."
+      },
+      "whyItMatters": {
+        "en": "A long explanation can make a small moment feel bigger. A short, warm apology lets everyone, including you, move on gently.",
+        "ja": "長い説明は、小さな出来事を大きく感じさせてしまうことがあります。短く温かいお詫びなら、自分自身も含めて、みんながやさしく先へ進めます。",
+        "id": "Penjelasan yang panjang bisa membuat momen kecil terasa lebih besar. Permintaan maaf yang singkat dan hangat membuat semua orang, termasuk kamu, bisa melangkah lagi dengan tenang."
+      },
+      "gentleMove": {
+        "en": "Try one plain sentence: \"I'm sorry, I didn't know. Thank you for showing me.\" Then let the moment rest. It is usually much smaller to others than it feels to you.",
+        "ja": "ひと言だけ、素直に。「すみません、知りませんでした。教えてくださってありがとうございます」。そして、そのままにしておきましょう。たいてい、相手にとっては自分が感じているよりずっと小さなことです。",
+        "id": "Coba satu kalimat sederhana: \"Maaf, aku tidak tahu. Terima kasih sudah memberi tahu.\" Lalu biarkan momen itu berlalu. Biasanya bagi orang lain hal itu jauh lebih kecil daripada yang kamu rasakan."
+      }
+    },
+    {
+      "id": "th-a-gentle-correction",
+      "situation": "repair",
+      "whereOften": null,
+      "notice": {
+        "en": "When someone kindly shows you a different way to do something, notice the small flush of embarrassment, and the care behind their words.",
+        "ja": "だれかが別のやり方をやさしく教えてくれたとき、ふと感じる気恥ずかしさと、その言葉の奥にある心づかいの両方に気づいてみましょう。",
+        "id": "Saat seseorang dengan baik hati menunjukkan cara lain melakukan sesuatu, perhatikan rasa malu kecil yang muncul, dan kepedulian di balik kata-katanya."
+      },
+      "whyItMatters": {
+        "en": "A gentle correction is often a sign of welcome: they want you to feel at home here. It is an invitation in, not a judgment.",
+        "ja": "やさしく教えてくれるのは、歓迎のしるしであることが多いものです。ここでくつろいでほしい、という気持ちから。評価ではなく、招き入れてくれているのです。",
+        "id": "Koreksi yang lembut sering kali tanda sambutan: mereka ingin kamu merasa betah di sini. Itu undangan untuk masuk, bukan penilaian."
+      },
+      "gentleMove": {
+        "en": "Receive it like a small gift: \"Ah, thank you.\" There is no need to defend yourself, or to get it perfect next time either.",
+        "ja": "小さな贈りもののように受け取ってみてください。「あ、ありがとうございます」。言いわけをする必要も、次から完璧にする必要もありません。",
+        "id": "Terimalah seperti hadiah kecil: \"Oh, terima kasih.\" Kamu tidak perlu membela diri, dan tidak perlu langsung sempurna lain kali."
+      }
+    },
+    {
+      "id": "th-letting-it-rest",
+      "situation": "repair",
+      "whereOften": null,
+      "notice": {
+        "en": "Later in the day, notice if you are replaying an awkward moment that no one else mentioned.",
+        "ja": "その日のあとになって、だれもふれなかった気まずい場面を、頭の中で何度もくり返していないか気づいてみましょう。",
+        "id": "Belakangan di hari itu, perhatikan apakah kamu terus memutar ulang momen canggung yang tidak disinggung siapa pun."
+      },
+      "whyItMatters": {
+        "en": "Often the other person has already let it go, or did not notice at all. Replaying it again and again rarely helps either of you.",
+        "ja": "相手はもう気にしていないか、そもそも気づいていないことも多いものです。何度も思い返しても、どちらの助けにもなりにくいのです。",
+        "id": "Sering kali orang lain sudah melupakannya, atau bahkan tidak menyadarinya. Memutarnya berulang-ulang jarang membantu kalian berdua."
+      },
+      "gentleMove": {
+        "en": "Name one small thing you would try next time, then set the memory down. If it still sits heavily, a light \"I hope I didn't seem rude earlier\" is enough to close it.",
+        "ja": "次に試してみたい小さなことをひとつ決めたら、その記憶はそっと置いてみてください。それでも気になるなら、「さっきは失礼に見えていなかったらいいのですが」と軽く伝えるだけで、区切りがつきます。",
+        "id": "Sebutkan satu hal kecil yang ingin kamu coba lain kali, lalu letakkan ingatan itu. Kalau masih terasa berat, ucapan ringan \"Semoga tadi aku tidak terkesan kurang sopan\" sudah cukup untuk menutupnya."
+      }
+    },
+    {
+      "id": "th-a-word-that-came-out-wrong",
+      "situation": "repair",
+      "whereOften": null,
+      "notice": {
+        "en": "When a word in a language that is not your first comes out wrong, notice how the listener responds. Often it is with a smile, not a frown.",
+        "ja": "母語ではない言葉で何か言おうとして、うまく出てこなかったとき、聞き手の反応に気づいてみましょう。しかめ面より、笑顔であることが多いはずです。",
+        "id": "Saat kamu mencoba berkata sesuatu dalam bahasa yang bukan bahasa pertamamu dan hasilnya keliru, perhatikan bagaimana pendengar menanggapinya. Sering kali dengan senyum, bukan cemberut."
+      },
+      "whyItMatters": {
+        "en": "Trying someone's language, even clumsily, says, \"I want to meet you where you are.\" That effort usually means more than perfect grammar.",
+        "ja": "たどたどしくても相手の言葉を使ってみることは、「あなたのいるところで会いたい」と伝えることです。その気持ちは、たいてい完璧な文法よりも大きな意味を持ちます。",
+        "id": "Mencoba memakai bahasa orang lain, meski terbata-bata, berarti berkata, \"Aku ingin menemuimu di tempatmu berada.\" Usaha itu biasanya lebih berarti daripada tata bahasa yang sempurna."
+      },
+      "gentleMove": {
+        "en": "Laugh softly with them if it feels natural, then try again, or switch to simple words and gestures. Your willingness is the gift.",
+        "ja": "自然にそうできるなら一緒に笑って、もう一度言ってみるか、簡単な言葉や身ぶりに切りかえてみてください。歩み寄ろうとする気持ちこそが贈りものです。",
+        "id": "Tertawalah pelan bersama mereka kalau terasa wajar, lalu coba lagi, atau beralih ke kata sederhana dan gerak tangan. Kesediaanmu itulah hadiahnya."
+      }
+    }
+  ],
+  "retiredIds": []
+}
