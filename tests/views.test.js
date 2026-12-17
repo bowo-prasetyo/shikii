@@ -12,9 +12,8 @@ import { addNote, addPosture, closeDb, deleteDatabase, listNotes } from '../src/
 import { setPasscode } from '../src/services/lock.js'
 import { useNotesLock } from '../src/composables/useNotesLock.js'
 
-const SHIPPED = JSON.parse(readFileSync('public/data/thresholds.json', 'utf8'))
-// The views are tested against the draft deck, as `npm run dev:drafts` serves it.
-const DRAFTS = JSON.parse(readFileSync('docs/drafts/thresholds.draft.json', 'utf8'))
+const DECK = JSON.parse(readFileSync('public/data/thresholds.json', 'utf8'))
+const EMPTY = { schemaVersion: 1, thresholds: [], retiredIds: [] }
 
 async function mountAt(component, path) {
   const router = createRouter({ history: createMemoryHistory(), routes })
@@ -39,7 +38,7 @@ beforeEach(async () => {
   useNotesLock().refresh()
   locale.value = 'en'
   await deleteDatabase()
-  serve(DRAFTS)
+  serve(DECK)
 })
 afterEach(async () => {
   vi.unstubAllGlobals()
@@ -53,7 +52,7 @@ describe('the Threshold', () => {
     const parts = wrapper.findAll('.card .part')
     expect(parts.map((p) => p.find('h2').text())).toHaveLength(3)
     const notice = wrapper.find('.notice .words').text()
-    expect(DRAFTS.thresholds.some((c) => c.notice.en === notice)).toBe(true)
+    expect(DECK.thresholds.some((c) => c.notice.en === notice)).toBe(true)
     expect(wrapper.find('input[type="checkbox"]').exists()).toBe(false)
     expect(wrapper.text()).not.toMatch(/score|streak|correct/i)
   })
@@ -63,19 +62,19 @@ describe('the Threshold', () => {
     await wrapper.find('input[value="repair"]').trigger('change')
     await settle()
     const first = wrapper.find('.notice .words').text()
-    expect(DRAFTS.thresholds.find((c) => c.notice.en === first).situation).toBe('repair')
+    expect(DECK.thresholds.find((c) => c.notice.en === first).situation).toBe('repair')
     expect(localStorage.getItem('shikii:situation')).toBe('"repair"')
     const another = wrapper.findAll('button').find((b) => b.text() === 'Another card')
     await another.trigger('click')
     const second = wrapper.find('.notice .words').text()
     expect(second).not.toBe(first)
-    expect(DRAFTS.thresholds.find((c) => c.notice.en === second).situation).toBe('repair')
+    expect(DECK.thresholds.find((c) => c.notice.en === second).situation).toBe('repair')
   })
 
   it('links to Field notes with the card', async () => {
     const { wrapper } = await mountAt(ThresholdView, '/')
     const notice = wrapper.find('.notice .words').text()
-    const card = DRAFTS.thresholds.find((c) => c.notice.en === notice)
+    const card = DECK.thresholds.find((c) => c.notice.en === notice)
     expect(wrapper.find(`a[href="/notes?card=${card.id}"]`).exists()).toBe(true)
   })
 
@@ -84,7 +83,7 @@ describe('the Threshold', () => {
     const { wrapper } = await mountAt(ThresholdView, '/')
     const words = wrapper.find('.notice .words')
     expect(words.attributes('lang')).toBe('id')
-    expect(DRAFTS.thresholds.some((c) => c.notice.id === words.text())).toBe(true)
+    expect(DECK.thresholds.some((c) => c.notice.id === words.text())).toBe(true)
   })
 
   it('shows the pinned posture above the card', async () => {
@@ -94,13 +93,11 @@ describe('the Threshold', () => {
   })
 
   it('is a quiet doorway while no cards have been reviewed, still offering the notes', async () => {
-    serve(SHIPPED)
+    serve(EMPTY)
     const { wrapper } = await mountAt(ThresholdView, '/')
-    expect(wrapper.find('.quiet-doorway').exists()).toBe(SHIPPED.thresholds.length === 0)
-    if (SHIPPED.thresholds.length === 0) {
-      expect(wrapper.find('fieldset').exists()).toBe(false)
-      expect(wrapper.find('a[href="/notes"]').exists()).toBe(true)
-    }
+    expect(wrapper.find('.quiet-doorway').exists()).toBe(true)
+    expect(wrapper.find('fieldset').exists()).toBe(false)
+    expect(wrapper.find('a[href="/notes"]').exists()).toBe(true)
   })
 
   it('still offers a way to write when the deck cannot load', async () => {
@@ -113,7 +110,7 @@ describe('the Threshold', () => {
 
 describe('Field notes', () => {
   it('writes a note linked to the card, then lists it with its kind and the card’s words', async () => {
-    const card = DRAFTS.thresholds[0]
+    const card = DECK.thresholds[0]
     const { wrapper, router } = await mountAt(NotesView, `/notes?card=${card.id}`)
     expect(wrapper.find('.linked').text()).toContain(card.notice.en)
     await wrapper.find('input[value="phrase"]').setValue(true)

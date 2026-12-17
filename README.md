@@ -12,7 +12,7 @@ No accounts, no tracking, no streaks or scores. Everything stays in your browser
 
 **Live (once released):** https://bowo-prasetyo.github.io/shikii/ · [日本語](https://bowo-prasetyo.github.io/shikii/ja/) · [Bahasa Indonesia](https://bowo-prasetyo.github.io/shikii/id/)
 
-> **Status: Phase 1, not yet released.** The app is built, but the deck in `public/data/thresholds.json` is empty until the first cards pass review in all three languages (see [docs/drafts/REVIEW.md](docs/drafts/REVIEW.md)). While the deck is empty, the deploy workflow skips building and publishing, with a note in the run summary. The Japanese and Indonesian interface text also awaits review by fluent readers.
+> **Status: Phase 1, in review.** The 26 starting cards are being read by fluent Japanese and Indonesian reviewers on a draft pull request ([docs/drafts/REVIEW.md](docs/drafts/REVIEW.md)). While `public/data/thresholds.json` on `main` is empty, the deploy workflow skips building and publishing, with a note in the run summary. The Japanese and Indonesian interface text also awaits review by fluent readers.
 
 ## The sanctuary suite
 

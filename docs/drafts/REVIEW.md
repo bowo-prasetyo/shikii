@@ -1,10 +1,12 @@
 # Draft Threshold Cards: Review Sheet
 
-The cards in [`thresholds.draft.json`](./thresholds.draft.json) are the **draft Phase 1 starting deck**: 26 cards, five per situation and six for `repair`. They follow [`CONTENT.md`](../CONTENT.md) and pass its automated checks (shape, all three languages, length caps, ID format, avoided words, and no named peoples).
+The Phase 1 starting deck: 26 cards, five per situation and six for `repair`.
 
-**None of them has been reviewed by a fluent reader yet.** They have had one editorial pass (below), which is not the review §7 asks for. The Japanese and Indonesian text was written alongside the English, by someone who isn't a native speaker of either. Treat both as careful drafts that need re-voicing, not as finished copy. Under `CONTENT.md` §7, a card moves into `public/data/thresholds.json` only after a fluent reader of `ja` and a fluent reader of `id` have gone through the checklist below.
+**They are under review now.** The cards have moved from [`thresholds.draft.json`](./thresholds.draft.json) into `public/data/thresholds.json` on a **draft pull request**, so reviewers can comment on each card in place. That pull request publishes Shikii when it merges, so it stays a draft until every card in it has passed the checklist below. A card that does not pass moves back into `thresholds.draft.json` before the merge.
 
-When a card passes, move it to `public/data/thresholds.json`, add its ID to `tests/fixtures/threshold-ids.json`, and mark it ✅ here. When every card has moved, delete this folder.
+The Japanese and Indonesian text was written alongside the English, by someone who isn't a native speaker of either, and has had one editorial pass (below). That is not the review `CONTENT.md` §7 asks for: a fluent reader of `ja` and a fluent reader of `id` still go through every card.
+
+[CARDS.md](CARDS.md) is a reading copy of every card for comments. When the pull request merges, delete both files; the review notes stay in the pull request.
 
 ---
 

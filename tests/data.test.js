@@ -26,23 +26,22 @@ describe('thresholds.json', () => {
     expect(checkIdRecord(SHIPPED, RECORD)).toEqual([])
   })
 
-  it('holds only reviewed cards: none of the drafts until they pass review (CONTENT.md §7)', () => {
-    // When a draft passes review it moves here and leaves the draft file.
-    const shipped = new Set(SHIPPED.thresholds.map((c) => c.id))
-    for (const draft of DRAFTS.thresholds) expect(shipped.has(draft.id), draft.id).toBe(false)
+  it('covers every situation, and repair is never the smallest (CONTENT.md §5)', () => {
+    const counts = {}
+    for (const c of SHIPPED.thresholds) counts[c.situation] = (counts[c.situation] ?? 0) + 1
+    expect(Object.keys(counts).sort()).toEqual(['arrival', 'conversation', 'hospitality', 'repair', 'shared-space'])
+    expect(counts.repair).toBe(Math.max(...Object.values(counts)))
   })
 })
 
 describe('the draft cards', () => {
-  it('already follow every rule a shipped card must', () => {
-    expect(validateThresholds(DRAFTS, { file: 'drafts' }).errors).toEqual([])
+  it('follow every rule a shipped card must', () => {
+    expect(validateThresholds(DRAFTS, { file: 'drafts', drafts: true })).toEqual({ errors: [], warnings: [] })
   })
 
-  it('cover every situation, and repair is never the smallest (CONTENT.md §5)', () => {
-    const counts = {}
-    for (const c of DRAFTS.thresholds) counts[c.situation] = (counts[c.situation] ?? 0) + 1
-    expect(Object.keys(counts).sort()).toEqual(['arrival', 'conversation', 'hospitality', 'repair', 'shared-space'])
-    expect(counts.repair).toBe(Math.max(...Object.values(counts)))
+  it('never share an id with a shipped card: a card that passes review leaves the drafts (CONTENT.md §7)', () => {
+    const shipped = new Set([...SHIPPED.thresholds.map((c) => c.id), ...SHIPPED.retiredIds])
+    for (const draft of DRAFTS.thresholds) expect(shipped.has(draft.id), draft.id).toBe(false)
   })
 })
 
