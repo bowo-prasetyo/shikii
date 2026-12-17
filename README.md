@@ -10,9 +10,9 @@ If you like, you keep private **Field notes**: something you noticed, words you 
 
 No accounts, no tracking, no streaks or scores. Everything stays in your browser, and it works offline.
 
-**Live (once released):** https://bowo-prasetyo.github.io/shikii/ · [日本語](https://bowo-prasetyo.github.io/shikii/ja/) · [Bahasa Indonesia](https://bowo-prasetyo.github.io/shikii/id/)
+**Live:** https://bowo-prasetyo.github.io/shikii/ · [日本語](https://bowo-prasetyo.github.io/shikii/ja/) · [Bahasa Indonesia](https://bowo-prasetyo.github.io/shikii/id/)
 
-> **Status: Phase 1, in review.** The 26 starting cards are being read by fluent Japanese and Indonesian reviewers on a draft pull request ([docs/drafts/REVIEW.md](docs/drafts/REVIEW.md)). While `public/data/thresholds.json` on `main` is empty, the deploy workflow skips building and publishing, with a note in the run summary. The Japanese and Indonesian interface text also awaits review by fluent readers.
+> **Status: Phase 1, live.** The starting deck has 26 cards. New cards wait in [docs/drafts/](docs/drafts/) until they pass review. The Japanese and Indonesian interface text still awaits review by fluent readers.
 
 ## The sanctuary suite
 
@@ -66,7 +66,7 @@ npm run check
 * [docs/DESIGN.md](docs/DESIGN.md): the design.
 * [docs/CONTENT.md](docs/CONTENT.md): how cards are written, reviewed, shipped and retired.
 * [docs/BRAND.md](docs/BRAND.md): the mark, colour and type.
-* [docs/drafts/](docs/drafts/): the first cards, waiting for review.
+* [docs/drafts/](docs/drafts/): new cards waiting for review.
 
 ## License
 
