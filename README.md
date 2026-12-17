@@ -12,7 +12,7 @@ No accounts, no tracking, no streaks or scores. Everything stays in your browser
 
 **Live (once released):** https://bowo-prasetyo.github.io/shikii/ · [日本語](https://bowo-prasetyo.github.io/shikii/ja/) · [Bahasa Indonesia](https://bowo-prasetyo.github.io/shikii/id/)
 
-> **Status: Phase 1, not yet released.** The app is built, but the deck in `public/data/thresholds.json` is empty until the first cards pass review in all three languages (see [docs/drafts/REVIEW.md](docs/drafts/REVIEW.md)). The deploy workflow refuses an empty deck. The Japanese and Indonesian interface text also awaits review by fluent readers.
+> **Status: Phase 1, not yet released.** The app is built, but the deck in `public/data/thresholds.json` is empty until the first cards pass review in all three languages (see [docs/drafts/REVIEW.md](docs/drafts/REVIEW.md)). While the deck is empty, the deploy workflow skips building and publishing, with a note in the run summary. The Japanese and Indonesian interface text also awaits review by fluent readers.
 
 ## The sanctuary suite
 
@@ -55,7 +55,7 @@ npm run check
 | Script | What it does |
 |---|---|
 | `npm run validate:upstream` | Also checks `public/data/support.json` against Engawa's |
-| `npm run validate:release` | As above, and fails while the deck is empty; the deploy workflow runs it |
+| `npm run validate:release` | As above, and fails while the deck is empty; the deploy workflow runs it once there are cards |
 | `npm run sync:support` | Copies `support.json` from Engawa, the source of truth |
 | `npm run fonts` | Rebuilds the Shippori Mincho subset (needs `pip install fonttools brotli`) |
 | `npm run brand` | Writes the SVG icons, marks, palette and social preview from `src/brand/mark.js` |
