@@ -341,7 +341,7 @@ shikii/
 │   ├── isolation.test.js         # clear-all leaves Engawa, Tsugite, Ishizue & Tsumugi intact
 │   ├── storage.test.js           # stores, migrations, atomic Posture pinning
 │   ├── exporter.test.js          # JSON/Markdown export/import round trip & migrations
-│   ├── data.test.js              # thresholds.json shape, required locales, stable & unique IDs
+│   ├── data.test.js              # thresholds.json shape, locales, field lengths, stable IDs (CONTENT.md)
 │   ├── lock.test.js              # passcode hashing, verify, wrong passcode, removal
 │   ├── csp.test.js               # built index.html has connect-src 'self'; worker URL check
 │   ├── i18n.test.js              # every key present in en, ja, id
