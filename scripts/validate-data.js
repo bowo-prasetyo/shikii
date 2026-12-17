@@ -61,8 +61,9 @@ function checkText(text, lang, where, errors) {
 /**
  * thresholds.json, or a draft file shaped like it (design §3.3, docs/CONTENT.md).
  * An empty deck is allowed while cards wait for review, unless `release`.
+ * A draft file (`drafts`) may be empty or cover only some situations.
  */
-export function validateThresholds(data, { file = 'thresholds.json', release = false } = {}) {
+export function validateThresholds(data, { file = 'thresholds.json', release = false, drafts = false } = {}) {
   const errors = []
   const warnings = []
   if (!data || typeof data !== 'object' || Array.isArray(data)) return { errors: [`${file}: must be an object with schemaVersion, thresholds and retiredIds`], warnings }
@@ -98,7 +99,9 @@ export function validateThresholds(data, { file = 'thresholds.json', release = f
     const move = card?.gentleMove?.en ?? ''
     if (SPENDING.test(move)) errors.push(`${where}: gentleMove.en mentions spending ("${move.match(SPENDING)[0]}"); gentle moves need no money (CONTENT.md §3, rule 3)`)
   })
-  if (thresholds.length === 0) {
+  if (drafts) {
+    // Nothing to say about an empty or partial draft file.
+  } else if (thresholds.length === 0) {
     if (release) errors.push(`${file}: no reviewed cards yet; the Threshold needs at least one before release (CONTENT.md §7)`)
     else warnings.push(`${file}: no reviewed cards yet (drafts wait in docs/drafts/)`)
   } else {
@@ -197,7 +200,7 @@ async function main() {
   collect(validateThresholds(thresholds, { release }))
   errors.push(...checkIdRecord(thresholds, JSON.parse(raw('tests/fixtures/threshold-ids.json'))))
   // Drafts follow the same rules, so authors hear about slips before review.
-  collect(validateThresholds(JSON.parse(raw('docs/drafts/thresholds.draft.json')), { file: 'docs/drafts/thresholds.draft.json' }))
+  collect(validateThresholds(JSON.parse(raw('docs/drafts/thresholds.draft.json')), { file: 'docs/drafts/thresholds.draft.json', drafts: true }))
   collect(validateSupport(JSON.parse(raw('public/data/support.json'))))
   if (process.argv.includes('--check-upstream')) errors.push(...(await checkUpstream(raw('public/data/support.json'))))
   for (const w of warnings) console.warn(`warning: ${w}`)
