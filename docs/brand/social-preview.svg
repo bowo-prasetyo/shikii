@@ -5,8 +5,8 @@
        docs/brand/social-preview.png by `npm run icons`, with the bundled Shippori
        Mincho. Set on Tetsu, the iron of the icon tile, with a Mizu-asagi rule
        under the words, long and level as a sill. -->
-  <rect width="1280" height="640" fill="#1f3634"/>
-  <g transform="translate(112 132) scale(4.4)"><rect x="6" y="7" width="52" height="6" rx="1.5" fill="#ece6d6"/><rect x="10" y="13" width="6" height="37" fill="#ece6d6"/><rect x="48" y="13" width="6" height="37" fill="#ece6d6"/><rect x="32.25" y="17.25" width="11.5" height="28.5" fill="none" stroke="#ece6d6" stroke-width="2.5"/><rect x="31" y="30.25" width="14" height="2.5" fill="#ece6d6"/><rect x="4" y="50" width="56" height="7" rx="1.5" fill="#93c4c1"/></g>
+  <rect width="1280" height="640" fill="#103a3c"/>
+  <g transform="translate(112 132) scale(4.4)"><rect x="8" y="6" width="48" height="6" rx="1" fill="#ece6d6"/><rect x="8" y="10" width="6" height="40" fill="#ece6d6"/><rect x="50" y="10" width="6" height="40" fill="#ece6d6"/><rect x="31" y="14" width="3" height="36" fill="#ece6d6"/><rect x="37" y="14" width="11" height="36" fill="#ece6d6"/><rect x="31" y="14" width="17" height="14" fill="#ece6d6"/><rect x="31" y="37" width="17" height="13" fill="#ece6d6"/><rect x="4" y="50" width="56" height="7" rx="1.5" fill="#93c4c1"/></g>
   <g font-family="Shippori Mincho, serif">
     <text x="470" y="206" font-size="88" font-weight="600" letter-spacing="7" fill="#ece6d6">敷居</text>
     <text x="664" y="206" font-size="52" letter-spacing="3" fill="#b9d3d0">Shikii</text>

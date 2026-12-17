@@ -84,7 +84,7 @@ export default defineConfig({
         scope: './',
         display: 'standalone',
         background_color: '#f7f4eb',
-        theme_color: '#1f3634', // Tetsu, the icon tile (docs/BRAND.md §3)
+        theme_color: '#103a3c', // Tetsu, the icon tile (docs/BRAND.md §3)
         icons: [
           { src: 'icon-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'icon-512.png', sizes: '512x512', type: 'image/png' },
