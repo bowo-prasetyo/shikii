@@ -15,7 +15,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # The deck ships empty until the first cards pass review (docs/CONTENT.md §7).
+  # While it is empty, skip building and publishing, and say so, instead of
+  # failing: the site simply stays unpublished.
+  deck:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.count.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: count
+        run: |
+          cards=$(node -p "JSON.parse(require('fs').readFileSync('public/data/thresholds.json', 'utf8')).thresholds?.length ?? 0")
+          if [ "$cards" -gt 0 ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            msg="Deploy skipped: public/data/thresholds.json has no reviewed cards yet (docs/CONTENT.md §7). The site stays unpublished until it does."
+            echo "::notice title=Deploy skipped::$msg"
+            echo "$msg" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
   build:
+    needs: deck
+    if: needs.deck.outputs.ready == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -24,7 +47,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # Refuses to publish without reviewed cards (docs/CONTENT.md §7).
+      # Checks the cards against every release rule; still refuses an empty deck.
       - run: npm run validate:release
       - run: npm test
       - run: npm run build
