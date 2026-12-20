@@ -5,7 +5,7 @@ import { flushPromises, mount } from '@vue/test-utils'
 import { createMemoryHistory, createRouter } from 'vue-router'
 import { routes } from '../src/router.js'
 import AboutView from '../src/views/AboutView.vue'
-import { siblingUrl } from '../src/services/siblings.js'
+import { instrumentsUrl, siblingUrl } from '../src/services/siblings.js'
 import { locale } from '../src/i18n/index.js'
 
 async function mountAbout() {
@@ -49,5 +49,13 @@ describe('sibling links', () => {
     // Plain navigation: nothing opens a new window or reaches into the page.
     for (const a of links) expect(a.attributes('target')).toBeUndefined()
     expect(w.text()).toContain(lang === 'ja' ? '縁側' : 'Engawa')
+  })
+
+  it('link to Instruments in the visitor language, with no parameters', () => {
+    expect(instrumentsUrl()).toBe('https://bowo-prasetyo.github.io/projects/')
+    expect(instrumentsUrl('en')).toBe('https://bowo-prasetyo.github.io/projects/')
+    expect(instrumentsUrl('id')).toBe('https://bowo-prasetyo.github.io/projects/id/')
+    expect(instrumentsUrl('ja')).toBe('https://bowo-prasetyo.github.io/projects/ja/')
+    expect(instrumentsUrl('fr')).toBe('https://bowo-prasetyo.github.io/projects/')
   })
 })

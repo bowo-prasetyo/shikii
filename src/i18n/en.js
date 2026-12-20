@@ -179,6 +179,7 @@ export default {
       'After your first visit, Shikii works offline.',
     ],
     siblingsTitle: 'Other rooms in the house',
+    instruments: 'Instruments, all apps by Bowo Prasetyo',
     siblingsIntro: 'Shikii has four siblings, built in the same spirit and just as private. Each is for a different moment.',
     siblings: {
       engawa: { name: 'Engawa 縁側, the veranda', text: 'For the end of the day: a private journal, a gentle soundscape, and a tea house where visitors breathe in the same rhythm.' },

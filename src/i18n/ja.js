@@ -179,6 +179,7 @@ export default {
       '一度訪れたあとは、オフラインでも使えます。',
     ],
     siblingsTitle: '同じ家の、ほかの部屋',
+    instruments: 'Instruments：Bowo Prasetyo のアプリ一覧',
     siblingsIntro: '敷居には、同じ考えでつくられた、同じように私的な四つのきょうだいがあります。それぞれが別のひとときのためにあります。',
     siblings: {
       engawa: { name: '縁側 Engawa', text: '一日の終わりに。自分だけの日記と、やさしい音の風景と、訪れた人が同じ呼吸を分かち合う茶室。' },
